@@ -1,4 +1,4 @@
-use ahash::{AHasher, RandomState};
+use ahash::RandomState;
 use std::collections::HashMap;
 
 advent_of_code::solution!(1);
