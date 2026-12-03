@@ -11,7 +11,7 @@ pub fn part_one(input: &str) -> Option<u64> {
     }
     // dbg!(&histogram);
     let mut values = histogram.into_iter().collect::<Vec<(usize, usize)>>();
-    values.sort_by(|l, r| r.1.cmp(&l.1));
+    values.sort_by_key(|l| std::cmp::Reverse(l.1));
     // dbg!(&values);
     let x = values
         .iter()
@@ -31,7 +31,7 @@ pub fn part_two(input: &str) -> Option<u64> {
     }
     // dbg!(&histogram);
     let mut values = histogram.into_iter().collect::<Vec<(usize, usize)>>();
-    values.sort_by(|l, r| l.1.cmp(&r.1));
+    values.sort_by_key(|l| l.1);
     // dbg!(&values);
     let x = values
         .iter()
