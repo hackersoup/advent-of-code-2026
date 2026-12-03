@@ -51,7 +51,7 @@ pub fn part_two(input: &str) -> Option<u64> {
 }
 
 #[cfg(test)]
-mod tests {
+mod tests_02 {
     use super::*;
 
     #[test]
